@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー｜郵便番号検索</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+                   "Noto Sans JP", "Yu Gothic", sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      color: #2c2c2c;
+      background: #f5f5f5;
+    }
+
+    /* ヘッダー */
+    header {
+      background: #1565c0;
+      color: #fff;
+      padding: 40px 20px 28px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: clamp(1.2rem, 4vw, 1.6rem);
+      font-weight: bold;
+      letter-spacing: 0.03em;
+      margin-bottom: 6px;
+    }
+
+    header .app-name {
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    /* メインコンテンツ */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 16px 64px;
+    }
+
+    /* セクションカード */
+    section {
+      background: #fff;
+      border-radius: 10px;
+      padding: 24px 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+
+    @media (min-width: 480px) {
+      section {
+        padding: 28px 28px;
+      }
+    }
+
+    h2 {
+      font-size: 1rem;
+      font-weight: bold;
+      color: #1565c0;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e3eaf7;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 1em;
+      background: #1565c0;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    p {
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 1.5em;
+      margin: 8px 0 10px;
+      font-size: 0.95rem;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    .note {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 10px;
+    }
+
+    a {
+      color: #1565c0;
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* TODO バッジ */
+    .todo {
+      display: inline-block;
+      background: #fff3cd;
+      color: #856404;
+      font-size: 0.78rem;
+      font-weight: bold;
+      padding: 2px 8px;
+      border-radius: 4px;
+      border: 1px solid #ffc107;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    /* フッター */
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #999;
+      padding: 20px 16px 32px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>プライバシーポリシー</h1>
+  <p class="app-name">郵便番号検索</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>基本方針</h2>
+    <p>
+      本アプリ「郵便番号検索」は、ユーザーの個人情報を一切収集・記録・外部送信しません。
+      安心してご利用いただけます。
+    </p>
+  </section>
+
+  <section>
+    <h2>収集する情報</h2>
+    <p>本アプリが収集・保存するユーザーデータはありません。</p>
+    <p>
+      入力した郵便番号・住所キーワードはアプリ内の検索処理にのみ使用され、
+      外部に送信されることはありません。
+    </p>
+    <p>
+      検索履歴はお使いの端末内にのみ保存されます。
+      アプリをアンインストールすると完全に削除されます。
+    </p>
+  </section>
+
+  <section>
+    <h2>インターネット接続について</h2>
+    <p>
+      本アプリがインターネットに接続するのは、<strong>郵便番号データの更新時のみ</strong>です。
+    </p>
+    <ul>
+      <li>接続先：日本郵便株式会社の公式サイト</li>
+      <li>取得するデータ：郵便番号・住所の対応データ（公開データ）</li>
+      <li>実行タイミング：ユーザーが「データ更新」メニューから手動で操作したときのみ</li>
+    </ul>
+    <p class="note">
+      通常の郵便番号検索は端末に内蔵されたデータを使用するため、
+      インターネット接続は不要です。
+    </p>
+  </section>
+
+  <section>
+    <h2>使用するデータについて</h2>
+    <p>
+      郵便番号データは日本郵便株式会社が公開している郵便番号データを使用しています。
+    </p>
+    <p class="note">
+      出典：<a href="https://www.post.japanpost.jp/zipcode/" target="_blank" rel="noopener noreferrer">
+        日本郵便株式会社 郵便番号データダウンロード
+      </a>
+    </p>
+  </section>
+
+  <section>
+    <h2>第三者への情報提供</h2>
+    <p>
+      ユーザーに関するいかなる情報も、第三者に提供・販売・共有することはありません。
+    </p>
+  </section>
+
+  <section>
+    <h2>広告・アクセス解析</h2>
+    <p>
+      本アプリは広告を表示しません。
+      また、アクセス解析ツールやトラッキング機能は一切使用していません。
+    </p>
+  </section>
+
+  <section>
+    <h2>プライバシーポリシーの変更</h2>
+    <p>
+      本ポリシーは必要に応じて更新することがあります。
+      重要な変更がある場合は、アプリのアップデートを通じてお知らせします。
+    </p>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <p>本アプリに関するご質問・ご意見は以下までお問い合わせください。</p>
+    <!-- TODO: メールアドレスを追加する -->
+    <p>メールアドレス：<span class="todo">TODO</span></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 郵便番号検索</p>
+</footer>
+
+</body>
+</html>
